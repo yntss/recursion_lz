@@ -7,7 +7,6 @@ def perfection(num, div=1, summ=0 ):
         summ+=div
     return perfection(num,div+1,summ) #Рекурсия для прогона дальше
 
-
 def main():
     num=int(input('Введите число: '))
     if perfection(num)==False:
