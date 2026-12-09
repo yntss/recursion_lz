@@ -1,7 +1,7 @@
 def euclid(a: int, b: int) -> int:
-    if b == 0:
-        return a
-    return euclid(b, a % b)
+    if b == 0: #По свойству НОДА, если б = 0, то НОД равень модуль а
+        return abs(a)
+    return euclid(b, a % b) #Обычный алгоритм Евклида
 
 def main():
     a=int(input('Введите 1 число: '))
